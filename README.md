@@ -2,6 +2,8 @@
   <img src="https://raw.githubusercontent.com/anuragpras/Shopify-Sessions-Automator/main/download%20(2).svg" width="100%" alt="Shopify Sessions Automator Banner">
 </p>
 
+<img width="1672" height="941" alt="sessions-img" src="https://github.com/user-attachments/assets/5b2b0081-8553-4f93-91b4-717ff614a4fb" />
+
 # Shopify Sessions → Google Sheets Sync (ShopifyQL Edition)
 
 
